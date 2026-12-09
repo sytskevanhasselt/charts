@@ -2,6 +2,7 @@
 
 ## 1.16.1 (2026-11-04)
 
+- Bumped the application version to 1.31.2
 - Upgrade `redis` to 8.10
 
 ## 1.16.0 (2026-10-29)
